@@ -1,0 +1,26 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+
+# Dataset
+data/
+
+# Audio recordings
+*.wav
+*.mp3
+*.flac
+
+# Temporary files
+.DS_Store
+*.tmp
+
+# Jupyter
+.ipynb_checkpoints/
